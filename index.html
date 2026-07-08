@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Simulasi Rantai Makanan Savana</title>
+</head>
+<body>
+  <div id="canvas-holder"></div>
+
+  <div class="hud" id="title-tag">Simulasi Interaktif &mdash; Rantai Makanan Savana</div>
+
+  <div class="hud" id="left-column">
+    <div class="panel" id="stats-panel">
+      <span class="c2"></span><span class="c3"></span>
+      <h3>Populasi Hidup</h3>
+      <div class="stat-row"><span><span class="dot grass"></span>Rumput (Produsen)</span><span id="s-grass">0</span></div>
+      <div class="stat-row"><span><span class="dot herb"></span>Kelinci (Herbivora)</span><span id="s-herb">0</span></div>
+      <div class="stat-row"><span><span class="dot carn"></span>Serigala (Karnivora)</span><span id="s-carn">0</span></div>
+      <div class="stat-row" style="margin-top:8px;border-top:1px solid #6b6242;padding-top:6px;">
+        <span>Predasi terjadi</span><span id="s-eaten">0</span></div>
+    </div>
+
+    <div class="panel" id="control-panel">
+      <span class="c2"></span><span class="c3"></span>
+      <h3>Panel Kontrol</h3>
+      <div class="ctrl-row">
+        <label><span>Kecepatan Simulasi</span><span id="v-speed">1.0x</span></label>
+        <input type="range" id="speed" min="0.2" max="3" step="0.1" value="1" />
+      </div>
+      <div class="ctrl-row">
+        <label><span>Jumlah Kelinci Awal</span><span id="v-herb">6</span></label>
+        <input type="range" id="herbCount" min="1" max="16" step="1" value="6" />
+      </div>
+      <div class="ctrl-row">
+        <label><span>Jumlah Serigala Awal</span><span id="v-carn">2</span></label>
+        <input type="range" id="carnCount" min="1" max="8" step="1" value="2" />
+      </div>
+      <div class="btn-row">
+        <button id="btn-pause">Jeda</button>
+        <button id="btn-reset">Ulangi</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="hud panel" id="info-panel">
+    <span class="c2"></span><span class="c3"></span>
+    <h3 id="info-name">-</h3>
+    <div class="role" id="info-role">-</div>
+    <p id="info-desc">Klik salah satu makhluk di scene untuk melihat perannya dalam rantai makanan.</p>
+  </div>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
